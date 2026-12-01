@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "generation": 0,
-  "current": null,
+  "generation": 1,
+  "current": 464510978,
   "previous": null,
-  "releases": []
+  "releases": [
+    {
+      "release_id": 464510978,
+      "manifest_sha256": "47884c6ff18ff7634fed8165c8f5138ef00dd47374cdba396ed56ddc15b331fc",
+      "immutable": true,
+      "status": "promoted",
+      "promoted_at": "2026-12-01T09:08:57.870Z"
+    }
+  ]
 }
