@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.13.1",
+  "version": "0.13.1",
+  "source_commit": "c15699c96030bf09069827abc22de6580056c3fb",
+  "tooling_commit": "c15699c96030bf09069827abc22de6580056c3fb",
+  "build_id": "312bdf6f-3ff6-4792-920c-c9d0abd634a2",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "7ae3aac301831e86c9af93b6013d6abd384723e85f68e65b43f41f1e6ae4ad89",
+  "app_asar_sha256": "92efbfcaaea650540c6c1943f38511f5bac8b3ea2b5e259c8c5c71fd8db994d5",
+  "app_tree_sha256": "1212444fd0775ece3321daea169ac14920578a60818f3f96f3cbc058d56ba509",
+  "provenance_sha256": "f0f238ba79663be3c8cd3f19ecb096039015459041748836bf55aa5a0e5ccb24",
+  "notarization": {
+    "app": "d7852bc4-2f95-4e47-84e3-3bd07f9a06cb",
+    "dmg": "339ff742-6117-4c77-b618-128763408372",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.13.1-arm64.zip",
+      "bytes": 1147719140,
+      "sha256": "a3a751d035ae9d403275ab1e0d9b9c65310c39794d286315b77307e01b939669"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.13.1-arm64.dmg",
+      "bytes": 1241274552,
+      "sha256": "f59fb1d54f0b77f28560fa348c15957a892a6560caed36d5218168e89d36b16c"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1912128662,
+    "notes": "# Uppercut Studio Alpha 0.13.1\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nThis build adds protected downloads, explicit update downloads and safe restart coordination. Original recordings and saved editing history remain local. Check for updates in Settings > About, then choose Download when you are ready. A downloaded update installs on restart or the next launch.\n\nDeveloper ID signed and notarized. Fresh installation and update acceptance on another Mac are recorded separately; they are not implied by packaging.\n\nSource: c15699c96030bf09069827abc22de6580056c3fb\nBuild: 312bdf6f-3ff6-4792-920c-c9d0abd634a2\n",
+    "notes_sha256": "c0deae4bc5889cf17c6ca32aacb18e1579d44c54e9c6439d7e2920d49b862cbd"
+  }
+}
