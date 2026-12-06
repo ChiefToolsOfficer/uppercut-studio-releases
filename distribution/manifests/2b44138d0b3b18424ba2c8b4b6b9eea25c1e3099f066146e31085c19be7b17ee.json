@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.14.0",
+  "version": "0.14.0",
+  "source_commit": "f9cb3259a34c39ea54c57f86c37bb2d12dfb3d9e",
+  "tooling_commit": "f9cb3259a34c39ea54c57f86c37bb2d12dfb3d9e",
+  "build_id": "86ff1400-3602-4e45-9e0e-32327d9dcf25",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "4e796845c751f3f8c463907fd0c9bf3d6feeb514fce5b32617e3f6b8fd2badf0",
+  "app_asar_sha256": "8739cbdf2812aedf5e94728bb84b6a68f84a4f047d1f07c0322a73c98a984a75",
+  "app_tree_sha256": "c3e1c4082faa00aeb247e94569e5d68c04c937a392ab214e3e232698bfb79844",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "e878a38c-8a17-4609-9a22-7a18722b6196",
+    "dmg": "359ac504-c7c5-466a-9589-71c426898162",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.0-arm64.zip",
+      "bytes": 1147974981,
+      "sha256": "97fe3d67717f009419008668e166e6b89333516381fde138821a5c8181447ae8"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.0-arm64.dmg",
+      "bytes": 1237572029,
+      "sha256": "7d2fc106689487e357fa350b2d5f65353fb742d1ac0d4bd7d28f19671467b0f4"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1913021882,
+    "notes": "# Uppercut Studio Alpha 0.14.0\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nWhat changed:\n- A calmer editor with a simple mode, and a Layers mode that opens every track when you need it.\n- Long tasks name each stage while they run, so you see real progress.\n- English and German. Switch the language in Settings.\n- Edit by hand on every track: captions, text, cutaways and sound.\n- Export saves to Movies > Uppercut Studio, with the captions, a cover image and your post text beside the film.\n\nGoing back: a film you edit in 0.14.0 does not open in 0.13.1.\n\nNeu:\n- Ein ruhigerer Editor mit einem einfachen Modus und dem Modus Ebenen, der jede Spur öffnet, wenn du sie brauchst.\n- Lange Aufgaben nennen jeden Schritt, während er läuft, so siehst du den echten Fortschritt.\n- Deutsch und Englisch. Die Sprache stellst du in den Einstellungen um.\n- Von Hand bearbeiten auf jeder Spur: Untertitel, Text, Schnittbilder und Ton.\n- Der Export speichert in Filme > Uppercut Studio, mit den Untertiteln, einem Titelbild und deinem Beitragstext neben dem Film.\n\nZurück zur alten Version: Ein Film, den du in 0.14.0 bearbeitest, öffnet sich nicht in 0.13.1.\n\nCheck for updates in Settings > About, then choose Download when you are ready. A downloaded update installs on restart or the next launch. Original recordings and saved editing history remain local.\n\nDeveloper ID signed and notarized. Fresh installation and update acceptance on another Mac are recorded separately; they are not implied by packaging.\n\nSource: f9cb3259a34c39ea54c57f86c37bb2d12dfb3d9e\nBuild: 86ff1400-3602-4e45-9e0e-32327d9dcf25\n",
+    "notes_sha256": "a58fe6f63b8d92ad6dbffd969c8733bb589a3601bb2e726490655486fe82f4e4"
+  }
+}
