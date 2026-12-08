@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.14.1",
+  "version": "0.14.1",
+  "source_commit": "c0dfdac83267bc1d6012053cc675011362a3b920",
+  "tooling_commit": "c0dfdac83267bc1d6012053cc675011362a3b920",
+  "build_id": "4d4c808a-681b-4b45-a77f-26dc65930533",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "3fdd76a5b876c3cfd4ca9d1f7d12e49c9c3295aa8e4cecdacf205b6382f937f4",
+  "app_asar_sha256": "ef381550cc88e86f531007764bbdc8774ca000cd7b04ae370755eec0b83c17b4",
+  "app_tree_sha256": "d383a32da8bd696a5224e16ba95c03faa545c925ecfcc7c1c0cef35d6beb71f2",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "25425b52-31f0-40e9-88ac-58f67eaf0482",
+    "dmg": "40ebebae-75b0-47ed-8208-d84f292ca0f0",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.1-arm64.zip",
+      "bytes": 1147998449,
+      "sha256": "3a1a4a429a7cd9f64e9476aa5ca10366ab2ef92d75d6a7da6d9b14f65c698dbc"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.1-arm64.dmg",
+      "bytes": 1242494500,
+      "sha256": "90d98c13b184c794f95856aa9eea80e16b9f3e773864da1ed04e175336ff642f"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1913109135,
+    "notes": "# Uppercut Studio Alpha 0.14.1\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nWhat changed:\n- Listening completes with the main-pass words when a sentence cannot be refined. Approximate timing has a dotted underline in the script.\n- Claude and ChatGPT can use a compatible CLI and login already on your Mac. Connections shows readiness and the reason when a connection needs attention.\n- Studio methods are available for the first AI cut. Other tools prepare in the background; native skill integration is optional and off by default.\n- Listening progress, retry actions, export folders and installation instructions are clearer. Menus follow the app language and the window size is remembered.\n\nGoing back: a film you edit in 0.14.1 does not open in 0.13.1.\n\nNeu:\n- Zuhören schließt mit den Wörtern des ersten Durchgangs ab, wenn sich ein Satz nicht fein abgleichen lässt. Ungefähre Zeitpunkte sind im Skript gepunktet unterstrichen.\n- Claude und ChatGPT können eine passende CLI und die bestehende Anmeldung auf deinem Mac nutzen. Verbindungen zeigt die Bereitschaft und den Grund, wenn etwas fehlt.\n- Studio-Methoden stehen für den ersten KI-Schnitt bereit. Weitere Werkzeuge werden im Hintergrund vorbereitet. Die native Skill-Integration ist optional und anfangs aus.\n- Fortschritt beim Zuhören, Wiederholen, Exportordner und Installation sind klarer. Menüs folgen der App-Sprache und die Fenstergröße bleibt erhalten.\n\nZurück zur alten Version: Ein Film, den du in 0.14.1 bearbeitest, öffnet sich nicht in 0.13.1.\n\nCheck for updates in Settings > About, then choose Download when you are ready. A downloaded update installs on restart or the next launch. Original recordings and saved editing history remain local.\n\nDeveloper ID signed and notarized. Fresh installation and update acceptance on another Mac are recorded separately; they are not implied by packaging.\n\nSource: c0dfdac83267bc1d6012053cc675011362a3b920\nBuild: 4d4c808a-681b-4b45-a77f-26dc65930533\n",
+    "notes_sha256": "55dbb2e041ba235e328d746653827c815f1be11614c91f9c8cabca5b1f381654"
+  }
+}
