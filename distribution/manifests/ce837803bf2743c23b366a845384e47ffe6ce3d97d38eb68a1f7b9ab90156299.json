@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.14.3",
+  "version": "0.14.3",
+  "source_commit": "f10e44cac3daa950081ac8dc6c7d9edf6b7963e2",
+  "tooling_commit": "f10e44cac3daa950081ac8dc6c7d9edf6b7963e2",
+  "build_id": "44d814bb-c1e8-46d3-894b-5bc5e2df6e44",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "c0d4c9aa764fee67b404b06e0f3e2528b1c40412c7bb3fec80797c1ab8bb6fad",
+  "app_asar_sha256": "6023a6fac28ec2c39266c96854a950b072f084424cb2ab64c66074b855e4ba94",
+  "app_tree_sha256": "5cabf2eca8bc0dac81c652107abf09122e056c5cf05fd993ccc4841a389de851",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "69fa95c3-1c1a-483c-9be1-c24815f25e23",
+    "dmg": "76a0ddbf-2a05-403b-822c-2d7ada9fd2b6",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.3-arm64.zip",
+      "bytes": 1148016714,
+      "sha256": "ce5f1ecf449f9fb938c1543c0edd1337c39f46031ef932bfba18a61af99d49f0"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.3-arm64.dmg",
+      "bytes": 1241501945,
+      "sha256": "d72baca61446d60cf7b812bbec338618142e4b7c63d9f596cc0e803dd9cfe76d"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1913221483,
+    "notes": "# Uppercut Studio Alpha 0.14.3\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nClaude and Codex Mac-client subprocesses now receive the explicit USER, LOGNAME and SHELL context. This addresses the returned Air capture where the existing Claude login was visible only with those fields. Missing GUI-launch fields use operating-system account metadata. API keys, tokens, alternate settings and unlisted ambient variables remain excluded. Existing CLI sign-ins are reused without changing the CLIs or their configuration.\n\nNeu: Die Mac-Verbindungen übergeben USER, LOGNAME und SHELL ausdrücklich. Damit wird der im Air-Test gemessene Anmeldekontext erhalten. Fehlende Werte beim App-Start kommen aus den Kontometadaten von macOS. API-Schlüssel, Tokens, andere Konfigurationen und nicht freigegebene Umgebungsvariablen bleiben ausgeschlossen. Bestehende CLI-Anmeldungen werden verwendet, ohne die CLIs oder ihre Konfiguration zu ändern.\n\nIncludes the connection, caption, progress, setup and installation fixes from 0.14.2.\nGoing back: a film you edit in 0.14.3 does not open in 0.13.1.\n\nCheck for updates in Settings > About. Downloaded updates install on restart or the next launch. Original recordings and saved editing history remain local.\n\nDeveloper ID signed and notarized. Fresh installation, updated-Air authentication and real AI workflow acceptance are recorded separately; they are not implied by packaging.\n\nSource: f10e44cac3daa950081ac8dc6c7d9edf6b7963e2\nBuild: 44d814bb-c1e8-46d3-894b-5bc5e2df6e44\n",
+    "notes_sha256": "c688c16bb88082e22f49587305af72876eed1fa3e47c0b2906f3403927c5ffb1"
+  }
+}
