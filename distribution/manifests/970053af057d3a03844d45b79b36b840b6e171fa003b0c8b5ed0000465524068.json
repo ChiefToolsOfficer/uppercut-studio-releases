@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.14.2",
+  "version": "0.14.2",
+  "source_commit": "70a9e5a8051281bf0ec7a24bca7e1516854ea953",
+  "tooling_commit": "70a9e5a8051281bf0ec7a24bca7e1516854ea953",
+  "build_id": "169b264d-860b-4e50-bc37-bd8b5cab342d",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "b0f02461154d151508ec701f52272cbdce3d81812a5c60e7d797caf8a812ca9b",
+  "app_asar_sha256": "8779e025cfe9e70d5f858ae89389df8b08969b0ea5b1b3030d86dea02265c0fd",
+  "app_tree_sha256": "53e32ab309af4c658c0effa40ac2bd67fe0c6c87e7cf4bcb875af7267acf283d",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "7ac4d1e2-9b8a-43ba-b725-7aff05455467",
+    "dmg": "44e4b97f-d9a0-48ab-b76e-fc76dba3432e",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.2-arm64.zip",
+      "bytes": 1148016637,
+      "sha256": "3cf6fe030efbf673016118d51cb1c993fb515a371a1663c580365bd7a8d62602"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.2-arm64.dmg",
+      "bytes": 1241151713,
+      "sha256": "db8968c7089c50f05abb9ac43d72cb635900635d62fa7d50e379daf7602142cb"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1913221087,
+    "notes": "# Uppercut Studio Alpha 0.14.2\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nWhat changed:\n- Connection checks give each step its own time budget, retry once after a timeout and notice sign-in when you return to the app. An old-version warning names the installed version and required minimum.\n- Caption edges and text saves keep the editor usable. Caption splits follow words; clip splits can snap to nearby word edges and refuse tiny fragments. Music and Effects have own-sound add buttons and keyboard volume controls.\n- Listening and export name their current stages. Cancelled exports clean up their own empty folders and clear the stop message on the next export.\n- Tool setup shows active and failed work, checks free space before downloading and offers to move a mounted app first. Native skill integration remains optional and off by default.\n- Installation notes match the payload. About, diagnostics and READ-ME.txt identify the version, source commit and build.\n\nGoing back: a film you edit in 0.14.2 does not open in 0.13.1.\n\nNeu:\n- Verbindungsprüfungen geben jedem Schritt ein eigenes Zeitlimit, wiederholen einen Timeout einmal und erkennen eine Anmeldung bei der Rückkehr zur App. Eine Warnung vor einer alten Version nennt die installierte Version und die erforderliche Mindestversion.\n- Untertitelkanten und Textspeicherung halten den Editor bedienbar. Untertitel werden an Wortgrenzen geteilt. Clips können an nahen Wortgrenzen einrasten und lehnen zu kurze Fragmente ab. Musik und Effekte haben Schaltflächen für eigene Töne und Lautstärkeregelung per Tastatur.\n- Zuhören und Export nennen den aktuellen Schritt. Abgebrochene Exporte entfernen ihre eigenen leeren Ordner. Beim nächsten Export verschwindet die Stoppmeldung.\n- Die Werkzeugeinrichtung zeigt laufende und fehlgeschlagene Arbeit, prüft freien Speicher vor Downloads und bietet zuerst an, die App vom Disk-Image zu verschieben. Die native Skill-Integration bleibt optional und anfangs aus.\n- Die Installationshinweise passen zum Inhalt. Über Uppercut, Diagnose und READ-ME.txt nennen Version, Quell-Commit und Build.\n\nZurück zur alten Version: Ein Film, den du in 0.14.2 bearbeitest, öffnet sich nicht in 0.13.1.\n\nCheck for updates in Settings > About, then choose Download when you are ready. A downloaded update installs on restart or the next launch. Original recordings and saved editing history remain local.\n\nDeveloper ID signed and notarized. Fresh installation and update acceptance on another Mac are recorded separately; they are not implied by packaging.\n\nSource: 70a9e5a8051281bf0ec7a24bca7e1516854ea953\nBuild: 169b264d-860b-4e50-bc37-bd8b5cab342d\n",
+    "notes_sha256": "e86477fe571b2c87cea4cb0857817d9ad44819cd48c642991090bfa8ab5f73d5"
+  }
+}
