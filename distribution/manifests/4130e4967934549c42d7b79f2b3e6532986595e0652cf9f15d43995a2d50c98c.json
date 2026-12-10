@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.14.4",
+  "version": "0.14.4",
+  "source_commit": "0c56333d0a6734d9ae26547594200c50f416d5d7",
+  "tooling_commit": "579f842641ff47b5f2a2118a4ef397967756e2a7",
+  "build_id": "aaa69ee1-cd0c-4f8a-af56-2667984b98f4",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "5e20108ee092b51d88a2f152929618eb38af783e66e0399538dade3ddd35c1f2",
+  "app_asar_sha256": "53ff0a647c283558e8fa48624e0cfbd4e650edde1f61b4ff59ed2e233d64f737",
+  "app_tree_sha256": "b677815b2955dfdb5643fabbcc952937b216b62aac5960715a3c15e7db8a82ab",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "7b12f35e-54e4-40b3-ba47-06e4181d875e",
+    "dmg": "d8656f7c-e7a9-4925-b7d7-199b3789b1fe",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.4-arm64.zip",
+      "bytes": 1148037951,
+      "sha256": "b4d65b2045f04baf58bed17c10a6332f22b12b1cfa23b163e6d74d3854ed540b"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.4-arm64.dmg",
+      "bytes": 1233300841,
+      "sha256": "7956e159083632ee3681aa0b579a41de37c958da6263fded182829ab11e79e07"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1913303808,
+    "notes": "# Uppercut Studio Alpha 0.14.4\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nWhat changed:\n- First cuts can finish with optional filler and pause notes. Meaning loss, unwanted speech, source-boundary conflicts and missing requirements still block adoption. A bad source reference has its own repair budget. Speech selection allows at most five requests; the whole guided workflow allows at most fifteen. These limits are ceilings, not a promise to spend every request.\n- Pause checks run in the background and share completed windows with the first cut. Import no longer starts a full-film audio finish ahead of listening. The qualified engine, model and bundled tools are unchanged.\n- Installed-update verification reads physical bundle bytes inside Electron, distinguishes a mismatch from verify_unavailable and records the field checked. Welcome names survive leaving setup and restarting; a hand-edited title wins. Caption splits preserve typed words and name the actual split word.\n- Tool setup admits each group against available space and its reserve, holds groups that do not fit and continues with others. Missing sound tools open their setup group. Export cancellation and retry clear stale errors.\n- Applied appears beside the edited graphic control for up to four seconds or until the next change. Saved stays visible. Window position, first-frame language, ruler ticks and diagnostics replacement are corrected. Export estimates use a smoothed recent rate and appear after fifteen seconds and five percent.\n\nNeu:\n- Ein erster Schnitt kann mit Hinweisen zu optionalen Fülllauten und Pausen fertig werden. Bedeutungsverlust, unerwünschte Sprache, Konflikte an Aufnahmegrenzen und fehlende Anforderungen blockieren weiter. Eine falsche Quellenreferenz bekommt einen eigenen Reparaturversuch. Die Sprachauswahl erlaubt höchstens fünf Anfragen, der gesamte geführte Ablauf höchstens fünfzehn. Diese Grenzen sind keine zugesagte Anzahl von Anfragen.\n- Pausen werden im Hintergrund geprüft; fertige Abschnitte werden beim ersten Schnitt wiederverwendet. Beim Import startet keine vollständige Tonbearbeitung mehr vor der Spracherkennung. Qualifizierte Engine, Modell und gebündelte Werkzeuge bleiben unverändert.\n- Die Update-Prüfung liest die tatsächlichen Bundle-Dateien in Electron und unterscheidet eine Abweichung von einer nicht verfügbaren Prüfung. Filmnamen bleiben beim Verlassen der Einrichtung und nach einem Neustart erhalten; ein von Hand geänderter Titel hat Vorrang. Untertitel behalten eingefügte Wörter beim Teilen und nennen das tatsächliche Trennwort.\n- Die Werkzeugeinrichtung prüft jede Gruppe gegen freien Speicher und Reserve, hält zu große Gruppen zurück und fährt mit anderen fort. Fehlende Tonwerkzeuge öffnen ihre Einrichtung. Ein erneuter Export entfernt alte Abbruch- und Fehlermeldungen.\n- Übernommen steht bis zu vier Sekunden oder bis zur nächsten Änderung beim bearbeiteten Grafikfeld. Gespeichert bleibt sichtbar. Fensterposition, Sprache beim ersten Bild, Zeitlineal und das Ersetzen von Diagnosedateien sind korrigiert. Die Export-Schätzung nutzt eine geglättete aktuelle Rate und erscheint nach fünfzehn Sekunden und fünf Prozent.\n\nImport measurements on the mini, same two recordings, one isolated run per row on 2026-12-09. Times in seconds:\n\n| Build | Admission and proxies | Main audio | Main listening | Main refinement | Pickup processing | Click to transcripts ready |\n|---|---:|---:|---:|---:|---:|---:|\n| 0.14.0 archived | 17.9 | 0.3 | 5.1 | 6.7 | 1.8 | 34.3 |\n| 0.14.3 archived | 17.7 | 24.1 | 5.1 | 6.6 | 1.9 | 58.4 |\n| 0.14.4 WP2 development source | 17.5 | 0.2 | 5.1 | 6.4 | 1.8 | 34.3 |\n\nSelected substage columns do not sum to the total. The older build uses worker-process observations; later builds also provide stage traces. These single mini runs are not an Air performance promise. Engine work, including per-window worker startup and model loading, remains for 0.15.\n\nImportmessung auf dem mini mit denselben zwei Aufnahmen, je ein isolierter Lauf am 2026-12-09, alle Werte in Sekunden. Die ausgewählten Teilschritte ergeben nicht die Gesamtzeit. Die ältere Version wurde über ihre Worker-Prozesse gemessen; neuere Versionen liefern zusätzlich Schrittprotokolle. Einzelne mini-Messungen sagen keine Air-Laufzeit zu. Engine-Arbeit einschließlich Worker-Start und Modellladen je Abschnitt bleibt für 0.15.\n\nGoing back: a film you edit in 0.14.4 does not open in 0.13.1.\nZurück zur alten Version: Ein Film, den du in 0.14.4 bearbeitest, öffnet sich nicht in 0.13.1.\n\nCheck for updates in Settings > About. Downloaded updates install on restart or the next launch. Original recordings and saved editing history remain local.\n\nDeveloper ID signed and notarized. Exact packaged checks, updated-Air acceptance and real AI workflow results are recorded separately; they are not implied by packaging. The Mac-client route remains owner-released for mac_client only; a successful login is not billing verification.\n\nSource: 0c56333d0a6734d9ae26547594200c50f416d5d7\nBuild: aaa69ee1-cd0c-4f8a-af56-2667984b98f4\n",
+    "notes_sha256": "1e9fd94c81a1b17c29586e6d30bcb547580e98843d50108aa5fcb771e24427b8"
+  }
+}
