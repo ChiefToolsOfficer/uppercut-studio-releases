@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generation": 6,
-  "current": 476518133,
-  "previous": 474976019,
+  "generation": 7,
+  "current": 477874568,
+  "previous": 476518133,
   "releases": [
     {
       "release_id": 464510978,
@@ -45,6 +45,13 @@
       "immutable": true,
       "status": "promoted",
       "promoted_at": "2026-12-10T10:47:05.056Z"
+    },
+    {
+      "release_id": 477874568,
+      "manifest_sha256": "cdce99dbc3963551e401c6a63d8c274823a6a6e3e2411eb35d0c1647a88e88e0",
+      "immutable": true,
+      "status": "promoted",
+      "promoted_at": "2026-12-11T08:31:04.134Z"
     }
   ]
 }
