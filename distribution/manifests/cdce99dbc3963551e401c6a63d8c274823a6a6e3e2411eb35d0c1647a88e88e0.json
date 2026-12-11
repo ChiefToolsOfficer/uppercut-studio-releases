@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.14.5",
+  "version": "0.14.5",
+  "source_commit": "f26567fb1d2a9c8675f9b14ac1e1005f1bebefe2",
+  "tooling_commit": "f26567fb1d2a9c8675f9b14ac1e1005f1bebefe2",
+  "build_id": "294ad01d-7183-435a-948f-0300a0c27147",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "dbcb0979036380ba02cd0750773c44f47312c1a45f4ac6c0b3811064fa185c49",
+  "app_asar_sha256": "96fd04feb2281aadd08e3ea4d1b47487afbf40e2eeb29ad62c63d729c018b534",
+  "app_tree_sha256": "5cc5fba29923f46f66dc12c3f14a3922c5b92ba081a19f271b2d5324aceaaf55",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "9c5606c9-60f5-4b96-b9af-d0a5801fb3c1",
+    "dmg": "9e8cf4e7-ff05-4683-9bcf-caf2631f0fc5",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.5-arm64.zip",
+      "bytes": 1148039157,
+      "sha256": "92bcfacdb6ec613c65405f38613b8200915531433612e22efa72e6169b75d1de"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.14.5-arm64.dmg",
+      "bytes": 1238474695,
+      "sha256": "9ff764955556d0bd5515b986097c680b55525cb456d4a3cd157d4ef3a424cc8b"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1913306091,
+    "notes": "# Uppercut Studio Alpha 0.14.5\n\nTest channel for Apple silicon Macs with macOS 14 or later.\n\nWhat changed:\n- An AI cut or chat change no longer fails with \"The AI connection is not ready yet\" when you come back to Uppercut after ten minutes or more. The connection check now runs in the background, and a request made during it waits for the result. A check that only times out keeps the connection.\n- HyperFrames stays at the version tested with this app and moves with app updates. Its newest skill needs a newer engine than the app includes, which 0.14.4 reported as a failed installation. That message clears at the next tool check without a new download. The other tool groups keep updating themselves.\n- A second attempt to install a tool starts with a clean folder and no longer stops with \"file exists\".\n- A finished cut is kept when the listening tool fails. The film review then says that listening was not performed. Stopping a cut still stops it.\n- Moving Uppercut to Applications asks whether to replace an older copy, and explains the way by hand when the move fails.\n- The title of a text shows \"…\" when words are left out.\n\nNeu:\n- Ein KI-Schnitt oder eine Änderung im Chat scheitert nicht mehr mit \"Die KI-Verbindung ist noch nicht bereit\", wenn du nach zehn Minuten oder länger zu Uppercut zurückkommst. Die Verbindung wird jetzt im Hintergrund geprüft, und eine Anfrage wartet so lange auf das Ergebnis. Läuft die Prüfung nur in eine Zeitüberschreitung, bleibt die Verbindung bestehen.\n- HyperFrames bleibt auf der Version, die mit dieser App geprüft wurde, und wechselt mit App-Updates. Der neueste Skill braucht eine neuere Engine, als die App enthält. 0.14.4 zeigte das als fehlgeschlagene Installation. Die Meldung verschwindet bei der nächsten Werkzeugprüfung ohne neuen Download. Die anderen Werkzeuggruppen aktualisieren sich weiter selbst.\n- Ein zweiter Installationsversuch eines Werkzeugs beginnt mit einem leeren Ordner und bricht nicht mehr mit \"file exists\" ab.\n- Ein fertiger Schnitt bleibt erhalten, wenn das Hörwerkzeug ausfällt. Die Filmprüfung sagt dann, dass das Anhören nicht stattgefunden hat. Wenn du einen Schnitt stoppst, stoppt er weiterhin.\n- Beim Verschieben nach Programme fragt Uppercut, ob eine ältere Version ersetzt werden soll, und erklärt den Weg von Hand, wenn es nicht klappt.\n- Der Titel eines Textes zeigt \"…\", wenn Wörter fehlen.\n\nThe qualified engine, speech model and bundled tools are unchanged from 0.14.4.\n\nGoing back: a film you edit in 0.14.5 does not open in 0.13.1.\nZurück zur alten Version: Ein Film, den du in 0.14.5 bearbeitest, öffnet sich nicht in 0.13.1.\n\nCheck for updates in Settings > About. Downloaded updates install on restart or the next launch. Original recordings and saved editing history remain local.\n\nDeveloper ID signed and notarized. Exact packaged checks, updated-Air acceptance and real AI workflow results are recorded separately; they are not implied by packaging. The Mac-client route remains owner-released for mac_client only; a successful login is not billing verification.\n\nSource: f26567fb1d2a9c8675f9b14ac1e1005f1bebefe2\nBuild: 294ad01d-7183-435a-948f-0300a0c27147\n",
+    "notes_sha256": "4aa05ab1641f63a7a6ade1160fa3019e862d5353417e3bce66f9f30620f01814"
+  }
+}
