@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.15.1",
+  "version": "0.15.1",
+  "source_commit": "b206392a520e469a8c8d2782f429e79722bea7cc",
+  "tooling_commit": "b206392a520e469a8c8d2782f429e79722bea7cc",
+  "build_id": "a8ff6288-8f1f-49bd-a48b-de540b8bd702",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "b9ac72dbd7b9d2098d09abfb49ff4136f61b1f52a79a72c436dba796c21a6f1f",
+  "app_asar_sha256": "21a58a3fd49344f6c18a67f5c070cd5d976b5fc34ff6cae0ea0dec5d6ee59669",
+  "app_tree_sha256": "0133451361798f0e2d1903e5afe6fb58891160e0fd12dd88456e7463b132acf4",
+  "provenance_sha256": "3a9aa696617c8a91bd6fa441d91551d6239bf799b6f72407e68efb91bdec1d2d",
+  "notarization": {
+    "app": "614346b0-c52f-4193-8c5a-24cf200f5129",
+    "dmg": "d833735f-dc2a-4db9-b820-d8d58e12e413",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.15.1-arm64.zip",
+      "bytes": 1157141159,
+      "sha256": "a2a89539085ddf1513dfd54a68e2f6e0f4e9b4b3df941fdb0038e5b4cb0426cf"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.15.1-arm64.dmg",
+      "bytes": 1247066849,
+      "sha256": "f35622b174f9bc17b2134937b849a1029c235c726b552b47a3f12d36457beb2f"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1923496800,
+    "notes": "# Uppercut Studio Alpha 0.15.1\n\nPrivate MacBook Air test for Apple silicon Macs running macOS 14 or later.\n\n## Try the new controls\n\n- Compare Bold, Clean and Scenes on the same silent sample in setup or Home. Select a style to use it for your next film. Practice edits stay in the sample.\n- Pause the film in Simple view. Click a caption or title to type on the picture. Use the panel to change its appearance. Enter applies the change. Escape cancels.\n- Open Layers to move titles or adjust timing. Existing projects keep their saved style. Test on a copy and keep your previous app until the test is complete.\n- Exports that stopped with a loudness message now finish.\n\n## Auf dem MacBook Air testen\n\n- Vergleiche Bold, Clean und Scenes mit demselben stummen Beispielfilm im ersten Schritt oder auf der Startseite. Du übernimmst nur den Stil. Textänderungen bleiben im Beispiel.\n- Halte den Film in der einfachen Ansicht an. Klick auf einen Untertitel oder Titel und schreib im Bild. Im Seitenbereich änderst du das Aussehen. Enter übernimmt die Änderung. Escape bricht ab.\n- Öffne die Ebenen, um Titel zu verschieben oder das Timing zu ändern. Bestehende Filme behalten ihren gespeicherten Stil. Teste mit einer Kopie und behalte die bisherige App, bis der Test abgeschlossen ist.\n- Exporte, die mit einer Lautstärke-Meldung stoppten, laufen jetzt durch.\n",
+    "notes_sha256": "a91c3705dc18a9b21e08f5973ac0d1c8513ba395c45e69773a24e03bacb52a71"
+  }
+}
