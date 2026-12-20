@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.17.0",
+  "version": "0.17.0",
+  "source_commit": "24acfa9f62f0b48aa10a82ce1ca17f6443092118",
+  "tooling_commit": "24acfa9f62f0b48aa10a82ce1ca17f6443092118",
+  "build_id": "14f44a26-e8c1-48a1-956e-2079af4f2e9d",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "dcba25bb383b289e4c16046c436ac6cb228229bef9479993cb05406eea66faef",
+  "app_asar_sha256": "3b095eb32dec22eab450df77c03952fbeb14c1334f20025db871f5d107b127c3",
+  "app_tree_sha256": "59f5a1971e3768fe853d495b7d5fb9c4e7abee39e7ba812628fda8dfadb10f32",
+  "provenance_sha256": "946967e45e4f2e59abd962bb888c008313f19d7616d294f94f89cfbcac55c654",
+  "notarization": {
+    "app": "34f019d4-b713-4ea9-82b9-db05f564891f",
+    "dmg": "7d176861-f379-400e-b85a-76178d59db79",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.17.0-arm64.zip",
+      "bytes": 1157205746,
+      "sha256": "93d5766d174f8143edfa1381dbea280edcadd15dec5848e5784e5334f01a2a13"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.17.0-arm64.dmg",
+      "bytes": 1252492010,
+      "sha256": "d79dc88b2ed2c6dcb037eb6635d1413754f9cb6a0da6da2f8a7b66bf56227794"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1923719377,
+    "notes": "# Uppercut Studio Alpha 0.17.0\n\nFor Apple silicon Macs running macOS 14 or later.\n\n## What is new since 0.15.1\n\nTurn a film into a series. Start another episode on the home screen with your own settings and look.\n\nStudio voice reduces room noise and evens out speech. A limiter keeps loud peaks in range during export. Feed 4:5, Square and Wide use your look's captions. Big words and scenes stay in Vertical.\n\nIn Settings you can see what Uppercut remembers and remove a rule. After an export you will see at most one question.\n\nA free account at www.uppercutai.dev lets you send feedback with diagnostics and back up your series and creator settings. The app works without an account. The separate switch for Taste and About me starts off and resets when you sign out.\n\nYou can connect Claude Code or Codex in Settings. Turning it on adds one Uppercut entry to that app's configuration. Turning it off removes only that entry.\n\n## Going back\n\nKeep 0.15.1 until your test is done. Ask us to help restore creators.before-0170.json and profiles.before-0170.json in place of creators.json and profiles.json. These copies cover settings only. Films have no backup copy. Version 0.15.1 cannot open Feed or Square edits or films from a series that uses Studio voice.\n\n## Neu seit 0.15.1\n\nMach aus einem Film eine Serie. Auf dem Startbildschirm beginnst du die nächste Folge mit deinen eigenen Einstellungen und deinem Look.\n\nDie Studiostimme reduziert Raumrauschen und gleicht die Lautstärke deiner Stimme an. Ein Begrenzer fängt beim Export laute Spitzen ab. Feed 4:5, Quadratisch und Querformat zeigen die Untertitel deines Looks. Große Wörter und Szenen gibt es nur im Hochformat.\n\nIn den Einstellungen siehst du, was sich Uppercut merkt, und kannst Regeln entfernen. Nach einem Export erscheint höchstens eine Frage.\n\nMit einem kostenlosen Konto auf www.uppercutai.dev kannst du Rückmeldungen mit Diagnosedaten senden und deine Serien und Einstellungen als Creator sichern. Die App funktioniert auch ohne Konto. Der eigene Schalter für Taste und About me ist anfangs aus. Beim Abmelden schaltet er sich wieder aus.\n\nDu kannst Claude Code oder Codex in den Einstellungen verbinden. Beim Einschalten schreibt Uppercut einen Eintrag in die Konfiguration der gewählten App. Beim Ausschalten wird nur dieser Eintrag entfernt.\n\n## Zurück zu 0.15.1\n\nBehalte 0.15.1 bis zum Ende des Tests. Wir helfen dir, creators.json und profiles.json durch creators.before-0170.json und profiles.before-0170.json zu ersetzen. Die Kopien sichern nur Einstellungen. Für Filme gibt es keine Kopien. Version 0.15.1 kann Filme im Format Feed oder Quadratisch und Filme aus Serien mit Studiostimme nicht öffnen.\n",
+    "notes_sha256": "f4ef4fb761603ac6c2e399f63831cd32ea1b232d2f23e384526567b5ef11db1b"
+  }
+}
