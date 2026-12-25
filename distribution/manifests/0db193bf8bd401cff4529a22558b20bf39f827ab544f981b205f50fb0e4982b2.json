@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.18.1",
+  "version": "0.18.1",
+  "source_commit": "8db21bc2ff416fb6e7c2e81a108204aea56b5f85",
+  "tooling_commit": "8db21bc2ff416fb6e7c2e81a108204aea56b5f85",
+  "build_id": "18d022a0-a79d-471b-bec8-2a5615500eef",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "bd3a357193845b2b9bab6d3fc31223378f243bf27efd3fbe9a329da149f026c9",
+  "app_asar_sha256": "3ee9b03fde3bc2576863c70571e1658cfb1ffc9ede73c83bba226f19cec4c4fb",
+  "app_tree_sha256": "1ea86fad605ce9521cc8b1936cb71f79fffc7931a534c05ee5283fa7e7a50145",
+  "provenance_sha256": "ffef7710f18ac3f8816dba565541d6c63dd75fe309b99341d7fa90b7dddec0c3",
+  "notarization": {
+    "app": "422daf29-826b-4e49-b0f3-f9340ea9f897",
+    "dmg": "8811072d-a41a-4f50-a0e6-43ae69fa08e7",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.18.1-arm64.zip",
+      "bytes": 1157476216,
+      "sha256": "73e3e6828edcde2bf8270166ee03691ad5e12331e6240057e72114df1628c7dd"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.18.1-arm64.dmg",
+      "bytes": 1250452174,
+      "sha256": "9bb5a34670f8117325b800fb9a56642a5adeda6e6d1f3e46018e27417a28b24b"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1924544036,
+    "notes": "# Uppercut Studio Alpha 0.18.1\n\nFor Apple silicon Macs running macOS 14 or later.\n\n## What is new since 0.17.0\n\nMake several films from one shoot day. Choose the recordings, say what the films are for, and Claude or ChatGPT suggests one story per film. You approve the plan and look at one sample film before the others are made. You can pause, come back after a restart and export the films you keep together. If the recordings hold fewer good stories than you asked for, Uppercut says so.\n\nEdit a film by writing in the chat. Ask for a sentence to go, a shorter film or bigger captions. Undo brings the last version back. When the AI needs a decision, it asks, and you can click an answer or write your own. An answer you have not sent yet stays in the chat.\n\nThe workspace is calmer, with the film and the chat in front. The detailed tools are one step away.\n\nA second export of an unchanged film takes seconds.\n\n## Good to know\n\nWatch every film to the end before you post it. A change of format can take two minutes, an animation much longer. Requests use the allowance of your own Claude or ChatGPT plan. Uppercut never buys more.\n\n## Going back\n\nKeep 0.17.0 until your test is done. A film you change in 0.18.1 can open empty in 0.17.0. It is still complete in 0.18.1. Films have no backup copy.\n\n## Neu seit 0.17.0\n\nMach mehrere Filme aus einem Drehtag. Wähl die Aufnahmen, sag, wofür die Filme sind, und Claude oder ChatGPT schlägt pro Film eine Geschichte vor. Du gibst den Plan frei und siehst dir einen Musterfilm an, bevor die anderen entstehen. Du kannst pausieren, nach einem Neustart weitermachen und die behaltenen Filme zusammen exportieren. Geben die Aufnahmen weniger gute Geschichten her, als du wolltest, sagt Uppercut das.\n\nBearbeite einen Film, indem du im Chat schreibst. Lass einen Satz weg, kürz den Film oder mach die Untertitel größer. Rückgängig holt die letzte Version zurück. Braucht die KI eine Entscheidung, fragt sie nach, und du klickst eine Antwort an oder schreibst deine eigene. Eine noch nicht gesendete Antwort bleibt im Chat stehen.\n\nDie Arbeitsfläche ist ruhiger, mit Film und Chat im Vordergrund. Die genauen Werkzeuge sind einen Schritt entfernt.\n\nEin zweiter Export eines unveränderten Films dauert nur Sekunden.\n\n## Gut zu wissen\n\nSieh dir jeden Film bis zum Ende an, bevor du ihn postest. Ein Formatwechsel kann zwei Minuten dauern, eine Animation deutlich länger. Anfragen nutzen das Kontingent deines eigenen Claude- oder ChatGPT-Tarifs. Uppercut kauft nie etwas dazu.\n\n## Zurück zu 0.17.0\n\nBehalte 0.17.0 bis zum Ende des Tests. Ein Film, den du in 0.18.1 änderst, kann in 0.17.0 leer erscheinen. In 0.18.1 ist er weiter vollständig. Für Filme gibt es keine Kopien.\n",
+    "notes_sha256": "84dfc976bd3e5964857ae4550c4ff90206b3865d3cdd5cf31107465c2623cc3b"
+  }
+}
