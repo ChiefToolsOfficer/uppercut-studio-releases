@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.24.0",
+  "version": "0.24.0",
+  "source_commit": "5711262a3de83caa64026c5575fe507a0812e7fa",
+  "tooling_commit": "5711262a3de83caa64026c5575fe507a0812e7fa",
+  "build_id": "0544096b-c27c-4b98-8d3d-2cbb7adaec7a",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "18dc263cbca11120e4091344f0880f7e43d3716f26e69663511b78649a58e987",
+  "app_asar_sha256": "bbb8cc1437e29cecb81ae851a46e5fbcfbcc2c0b6ae8c4b3450c3009c11eb8ee",
+  "app_tree_sha256": "8e3aefb3cfe9f739051b1363b632f512bcb6762586e09ac1fe286018c5142d8b",
+  "provenance_sha256": "64ad119abaea71c501f97a0cfe2cb0eee5d3bfa80c50de3927b6c503cc70c380",
+  "notarization": {
+    "app": "7230403d-d12e-4caa-8459-bdf99645f39b",
+    "dmg": "2b598494-832a-424e-989f-dcbb6f3ec5e6",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.24.0-arm64.zip",
+      "bytes": 1157632807,
+      "sha256": "45f1e25cc78c9d86cc921d44dc48b89c4379a29544a4781460db1fde4ba660f8"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.24.0-arm64.dmg",
+      "bytes": 1247380360,
+      "sha256": "1ac4058608667c28e5a2f4454e9ad389f28f5fee8937cfceb5f86fca01ef3912"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1925081357,
+    "notes": "# Uppercut Studio Alpha 0.24.0\n\nFor Apple silicon Macs running macOS 14 or later.\n\n## New since 0.18.1\n\n- Publishing Studio: after an export, open Publishing Studio and plan the posts for Instagram, TikTok and YouTube. Write one caption or one per channel, pick the cover, set times in the calendar and approve exactly the version you saw. The manual export puts the film or slides, the captions and a calendar file into a folder you choose.\n- Make an image carousel from what is said in a film. Edit the text, the photo and the order of the slides before you approve them.\n- Posting from the app to connected accounts is built in but not open yet. Publishing Studio tells you when your account can use it. Until then nothing is uploaded and you post by hand.\n- Effects: open Effects in the workspace or type / in the chat. Import a reference video for a film from a file or a public link, scan it on your Mac and see the movements it uses. Add one or several to the film, check the word, shot or cut each one lands on, then send. Your reference stays private and never appears in the film.\n- Four movements can be rebuilt: Window Lift, Card Wipe, Frame Stack and Edge Glow. Cuts and camera moves are shown as findings only.\n- Claude or ChatGPT can suggest placements. One request shares the chosen movements, the timing options and the candidate words, nothing from the reference.\n- Browse your footage, pick passages and make several films. You approve the plan, the sample, the remaining films and the delivery.\n- Claude Code or Codex can suggest a plan for several films. In Settings, turn on \"Let Claude Code or Codex work in Uppercut\", restart the client and compare the code on both screens. You choose what to share. The suggestion replaces your draft plan only when you accept it, and you can switch back until the sample starts.\n- Review editing preferences in Memory and save a rule for all films or a linked client or series.\n- Fixed: a passage that ran to the end of a recording was often refused, both for playing and for using it in a film.\n\n## Good to know\n\n- Timing is adapted to your film. Shape and easing are estimates, so watch each effect before you export. A film can have three references, five minutes in total.\n- After the upgrade, open Settings and press Repair once for each client you had turned on. Restart the client afterwards.\n- A client you turned on can use the usual film tools at any time. The 15 minutes cover the passages you share for several films.\n- If the client stops or the connection ends after you approved the plan, finish the batch in Uppercut. A new connection works again with the next batch.\n- Passages you shared went to the provider of that client and can't be recalled.\n\n## Going back\n\nKeep a backup of the app and its data before upgrading. Quit Uppercut and restore the earlier app and its matching data together. Press Repair once for each client. Keep any new exports separately.\n\n## Neu seit 0.18.1\n\n- Publishing Studio: Öffne nach einem Export das Publishing Studio und plane die Beiträge für Instagram, TikTok und YouTube. Schreib einen Text für alle oder einen je Kanal, wähle das Titelbild, setz Zeiten im Kalender und gib genau die Version frei, die du gesehen hast. Der manuelle Export legt Film oder Folien, Texte und eine Kalenderdatei in einen Ordner deiner Wahl.\n- Mach aus dem Gesagten eines Films ein Bilderkarussell. Text, Foto und Reihenfolge der Folien änderst du vor der Freigabe.\n- Das Posten aus der App auf verbundene Konten ist eingebaut, aber noch nicht freigeschaltet. Das Publishing Studio zeigt dir, wann dein Konto es nutzen kann. Bis dahin wird nichts hochgeladen und du postest von Hand.\n- Effekte: Öffne Effekte in der Arbeitsfläche oder tippe / in den Chat. Importiere ein Referenzvideo für einen Film, als Datei oder über einen öffentlichen Link, prüfe es auf deinem Mac und sieh dir die Bewegungen darin an. Füge eine oder mehrere zum Film hinzu, prüfe, auf welchem Wort, Bild oder Schnitt sie landen, und sende. Deine Referenz bleibt privat und erscheint nie im Film.\n- Vier Bewegungen lassen sich nachbauen: Window Lift, Card Wipe, Frame Stack und Edge Glow. Schnitte und Kamerafahrten werden nur als Fund gezeigt.\n- Claude oder ChatGPT kann Positionen vorschlagen. Eine Anfrage teilt die gewählten Bewegungen, die Zeitoptionen und die passenden Wörter, nichts aus der Referenz.\n- Durchsuche deine Aufnahmen, wähle Passagen und erstelle mehrere Filme. Du gibst Plan, Muster, weitere Filme und Ausgabe frei.\n- Claude Code oder Codex kann einen Plan für mehrere Filme vorschlagen. Schalte in den Einstellungen \"Claude Code oder Codex in Uppercut arbeiten lassen\" ein, starte das Programm neu und vergleiche den Code auf beiden Seiten. Du wählst, was geteilt wird. Der Vorschlag ersetzt deinen Entwurf erst, wenn du ihn übernimmst, und bis das Muster startet, kannst du zurückwechseln.\n- Prüfe deine Schnittwünsche unter Erinnerungen und speichere eine Regel für alle Filme, einen verknüpften Kunden oder eine Serie.\n- Behoben: Passagen, die bis zum Ende einer Aufnahme gingen, wurden oft abgelehnt, beim Abspielen und beim Verwenden im Film.\n\n## Gut zu wissen\n\n- Die Zeiten werden an deinen Film angepasst. Form und Bewegungskurve sind geschätzt, sieh dir also jeden Effekt vor dem Export an. Pro Film sind drei Referenzen mit insgesamt fünf Minuten möglich.\n- Öffne nach dem Update die Einstellungen und klicke für jedes eingeschaltete Programm einmal auf Reparieren. Starte es danach neu.\n- Ein eingeschaltetes Programm kann die üblichen Filmwerkzeuge jederzeit nutzen. Die 15 Minuten gelten für die Passagen, die du für mehrere Filme teilst.\n- Bleibt das Programm stehen oder endet die Verbindung nach der Freigabe des Plans, machst du die Filme in Uppercut fertig. Neu verbinden kannst du dich beim nächsten Mal wieder.\n- Geteilte Passagen gingen an den Anbieter des Programms und lassen sich nicht zurückholen.\n\n## Zurück zu 0.18.1\n\nSichere vor dem Update die App und ihre Daten. Beende Uppercut und stelle die frühere App zusammen mit ihren passenden Daten wieder her. Klicke für jedes Programm einmal auf Reparieren. Bewahre neue Exporte getrennt auf.\n\nBuild 0544096b-c27c-4b98-8d3d-2cbb7adaec7a · 5711262a3de83caa64026c5575fe507a0812e7fa\n",
+    "notes_sha256": "5088ae28c9dae21d2300d76c3d42c221273e543e4e0e41a773854f52bd5f664a"
+  }
+}
