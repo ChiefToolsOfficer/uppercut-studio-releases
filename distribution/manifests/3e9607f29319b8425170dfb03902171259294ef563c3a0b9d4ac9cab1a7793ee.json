@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.25.0",
+  "version": "0.25.0",
+  "source_commit": "fa76a59a4e394abc903578321ac4a9fac556c403",
+  "tooling_commit": "fa76a59a4e394abc903578321ac4a9fac556c403",
+  "build_id": "c370df82-93a0-4712-a27b-a957a8eaa0f9",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "2a5f674160312a81723c914996f03020f9f9d0fa15c5ecbe56b9db3e2d8c6731",
+  "app_asar_sha256": "d9c86fa738333fc66c2dce580f37a9eb948a4707335ffea5e748a0e614a81e16",
+  "app_tree_sha256": "f3296d1a6e9939f9ffa3479f31b55751365c9be96e967c8c9fadb7ad71c42f75",
+  "provenance_sha256": "64ad119abaea71c501f97a0cfe2cb0eee5d3bfa80c50de3927b6c503cc70c380",
+  "notarization": {
+    "app": "56f0fb26-6228-414a-af60-e7441c758afa",
+    "dmg": "e8dadd9c-e1a5-4a52-b30d-9698d4d9f31c",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.25.0-arm64.zip",
+      "bytes": 1157655765,
+      "sha256": "b51bc3c631346cc45c6f13ad9a158bff6ea068c44ee5f2fe10d9a8ca447679fd"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.25.0-arm64.dmg",
+      "bytes": 1242807322,
+      "sha256": "65cebbab1a00289b9bafe53a3750adea883db591042d3adc16118f3bab38bd82"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1925168254,
+    "notes": "# Uppercut Studio Alpha 0.25.0\n\nFor Apple silicon Macs running macOS 14 or later.\n\n## New since 0.24.0\n\n- Find stories: open Several films, choose a library or one long recording and Uppercut suggests up to ten films from what is said in it. The search runs on your Mac and sends nothing.\n- Play every suggestion with its original words, search the other passages, leave some out or add your own. Passages you used before are marked and stay out unless you include them again. Choosing passages by hand works as before.\n- You see which AI and which account get the material before you approve. You approve the plan with its sample, then the sample, the remaining films and the delivery one after the other.\n- Save a plan without starting it, or change the plan after you have seen the sample. The first cut stays as its own project.\n- If two openings of one film no longer share the same middle part, Uppercut points to the place. Publishing Studio reminds you when both openings are planned for the same account less than 24 hours apart.\n- Words the speech model invented over silence are left out.\n- Settings has a page for Connected accounts. Posting from the app is still not open. Until then nothing is uploaded and you post by hand.\n\n## Good to know\n\n- Suggestions follow simple rules, not taste. Unclear words, uncertain speakers or missing context set a passage aside. Few or no suggestions is a normal result. Listen before you approve.\n- This version was tested with made-up footage. Long recordings with several voices, noise or music may behave differently, so please report what goes wrong.\n- A note you write for a film stays a note until you ask for an edit.\n- If you stop a search or close the window, start it again. What was already read is reused.\n\n## Going back\n\nKeep a backup of the app and its data before upgrading. Quit Uppercut and restore the earlier app and its matching data together. Press Repair once for each client. Keep any new exports separately.\n\n## Neu seit 0.24.0\n\n- Geschichten finden: Öffne Mehrere Filme und wähle eine Mediathek oder eine lange Aufnahme. Uppercut schlägt aus dem Gesagten bis zu zehn Filme vor. Die Suche läuft auf deinem Mac und sendet nichts.\n- Spiel jeden Vorschlag mit dem Originalwortlaut ab, durchsuche die übrigen Passagen, lass welche weg oder nimm eigene dazu. Schon verwendete Passagen sind markiert und bleiben draußen, bis du sie erneut auswählst. Passagen von Hand auszuwählen geht wie bisher.\n- Vor der Freigabe siehst du, welche KI und welches Konto das Material bekommt. Du gibst zuerst den Plan mit dem Musterfilm frei, danach einzeln das Muster, die weiteren Filme und die Ausgabe.\n- Speichere einen Plan, ohne ihn zu starten, oder ändere ihn, nachdem du das Muster gesehen hast. Der erste Schnitt bleibt als eigenes Projekt erhalten.\n- Weichen zwei Einstiege eines Films im gemeinsamen Teil voneinander ab, zeigt Uppercut die Stelle. Das Publishing Studio erinnert dich, wenn beide für dasselbe Konto mit weniger als 24 Stunden Abstand geplant sind.\n- Wörter, die das Sprachmodell in Stille erfunden hat, werden weggelassen.\n- In den Einstellungen gibt es eine Seite für Verbundene Konten. Das Posten aus der App ist noch nicht freigeschaltet. Bis dahin wird nichts hochgeladen und du postest von Hand.\n\n## Gut zu wissen\n\n- Die Vorschläge folgen einfachen Regeln, nicht deinem Geschmack. Undeutliche Wörter, unklare Sprecher oder fehlender Zusammenhang stellen eine Passage zurück. Wenige oder keine Vorschläge sind normal. Hör rein, bevor du freigibst.\n- Diese Version wurde mit künstlichem Material getestet. Lange Aufnahmen mit mehreren Stimmen, Lärm oder Musik können sich anders verhalten. Melde bitte, was nicht klappt.\n- Ein Hinweis zu einem Film bleibt ein Hinweis, bis du eine Änderung beauftragst.\n- Wenn du eine Suche abbrichst oder das Fenster schließt, starte sie neu. Schon Gelesenes wird wiederverwendet.\n\n## Zurück zu 0.24.0\n\nSichere vor dem Update die App und ihre Daten. Beende Uppercut und stelle die frühere App zusammen mit ihren passenden Daten wieder her. Klicke für jedes Programm einmal auf Reparieren. Bewahre neue Exporte getrennt auf.\n\nBuild c370df82-93a0-4712-a27b-a957a8eaa0f9 · fa76a59a4e394abc903578321ac4a9fac556c403\n",
+    "notes_sha256": "0a93af4f7ced19834d537b126a9218f2dd081d712800ad9aa3ae48238db105f1"
+  }
+}
