@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "repository": "ChiefToolsOfficer/uppercut-ai",
+  "tag": "studio-v0.28.0",
+  "version": "0.28.0",
+  "source_commit": "10b6dee2e147aa58137a344a9214927e9e613b25",
+  "tooling_commit": "10b6dee2e147aa58137a344a9214927e9e613b25",
+  "build_id": "24680960-e833-4a47-bdce-1f3ac88d4934",
+  "platform": "darwin-arm64",
+  "bundle_id": "dev.uppercutai.studio.alpha",
+  "team_id": "BG7J8F6LLU",
+  "source_tree_sha256": "ac70cf06b7fcfe5acc60b5946c150e6bb9b122c2268967a289d3d5b1c5e5557b",
+  "app_asar_sha256": "587ccbf893b7dd78cde4d47572756901bb9f910b195de31055d9936f520a1974",
+  "app_tree_sha256": "42951920bd4bc8d68ea9710a3a8e7802751600aaed648325083ffe0420f076c1",
+  "provenance_sha256": "81e11dbab30ae9c48dd8a61b06a2d4829043cd9568cd685b235e2d8660b2b9d5",
+  "notarization": {
+    "app": "d624575c-9b20-4eb0-9597-13445927624b",
+    "dmg": "a7338b60-f26a-4a7e-933e-8927d9134910",
+    "status": "Accepted"
+  },
+  "preparation": "fresh-sanitized-build",
+  "external_installation_verified": false,
+  "provider_qualification": "not-established-for-this-candidate",
+  "artifacts": [
+    {
+      "name": "Uppercut-Studio-Alpha-0.28.0-arm64.zip",
+      "bytes": 1157794967,
+      "sha256": "314cda14ccd13034815547727d781c8d2965d7d69a06410b966ccb02178907ad"
+    },
+    {
+      "name": "Uppercut-Studio-Alpha-0.28.0-arm64.dmg",
+      "bytes": 1247963525,
+      "sha256": "34b53d1edbd115f35d4d8dd185620fb68b31793b87a323bba9048f8d69de212e"
+    }
+  ],
+  "distribution": {
+    "channel": "test",
+    "os": "darwin",
+    "arch": "arm64",
+    "min_os": "14.0",
+    "data_schema": 5,
+    "migration": "none",
+    "unpacked_bytes": 1925661170,
+    "notes": "# Uppercut Studio Alpha 0.28.0\n\nFor Apple silicon Macs running macOS 14 or later.\n\n## New since 0.25.0\n\n- Start with your film: play a recording before you connect an AI, or practice with the sample film. Try six openings, write your own title and save the result as a real movie.\n- After your first film you can save its look and start the next episode with it. The new film gets fresh footage and none of the old text.\n- Motion Studio, inside the effects: place a number behind the speaker or let a paper roll land in the shot. You see a preview first and can undo it.\n- Uppercut checks your cut for repeated or missing words, a take that plays twice, a cut inside a word and a very tight crop. Watch the correction, then apply it or keep the original.\n- Try a shorter opening with a title, and compare two looks that follow the preferences you saved.\n- Delivery saves one film in up to four sizes: Reel, Feed, Square and Widescreen, with subtitles, a cover and a post text if you want them.\n- If the disk is too full for an export, Uppercut shows which old opening previews it can make again later. It removes only what you approve and then finishes the export.\n- Help works offline and can be searched. If something fails, the way to repair it stands next to the message. You see your feedback before it is sent, and technical details go along only if you agree.\n- Long jobs show an estimate only when it is reliable. Interrupted batches, reviews and restores can be continued.\n\n## Good to know\n\n- Checks, previews, practice and export run on your Mac and use no AI allowance.\n- These parts need an update of our website that is not live yet: private posting drafts, Insights, membership and settings sync. Until then they stay unavailable. Nothing is posted.\n- While a Motion Studio effect is in your film, trimming, splitting and moving clips is blocked. Remove the effect, change the cut, then add it again.\n- If you keep the full frame, black bars may appear. Captions can look small in Widescreen, because they belong to the picture.\n- The new parts were tested with computer-made footage. Check every film before you post it.\n- Posting from the app is still not open.\n\n## Going back\n\nKeep a backup of the app and its data before upgrading. Quit Uppercut and restore the earlier app and its matching data together. Press Repair once for each client. Keep any new exports separately.\n\n## Neu seit 0.25.0\n\n- Beginne mit deinem Film: Spiel eine Aufnahme ab, bevor du eine KI verbindest, oder übe mit dem Beispielfilm. Probiere sechs Anfänge aus, schreib deinen eigenen Titel und sichere das Ergebnis als echten Film.\n- Nach deinem ersten Film kannst du seinen Look speichern und die nächste Folge damit beginnen. Der neue Film bekommt neues Material und keinen alten Text.\n- Motion Studio, bei den Effekten: Setz eine Zahl hinter die Person oder lass eine Papierrolle im Bild landen. Du siehst zuerst eine Vorschau und kannst alles rückgängig machen.\n- Uppercut prüft deinen Schnitt auf doppelte oder fehlende Wörter, doppelt laufende Aufnahmen, Schnitte mitten im Wort und sehr enge Ausschnitte. Sieh dir die Korrektur an und übernimm sie, oder behalte das Original.\n- Probiere einen kürzeren Anfang mit Titel aus und vergleiche zwei Looks, die zu deinen gespeicherten Vorlieben passen.\n- Lieferung speichert einen Film in bis zu vier Formaten: Reel, Feed, Quadrat und Querformat, auf Wunsch mit Untertiteln, Titelbild und Beitragstext.\n- Ist der Speicher für einen Export zu voll, zeigt Uppercut alte Vorschauen von Anfängen, die es später neu erstellen kann. Es entfernt nur, was du freigibst, und beendet dann den Export.\n- Die Hilfe funktioniert offline und lässt sich durchsuchen. Geht etwas schief, steht der Weg zur Reparatur direkt bei der Meldung. Du siehst dein Feedback, bevor es gesendet wird, und technische Angaben gehen nur mit, wenn du zustimmst.\n- Lange Aufgaben zeigen nur dann eine Restzeit, wenn sie verlässlich ist. Unterbrochene Stapel, Prüfungen und Wiederherstellungen kannst du fortsetzen.\n\n## Gut zu wissen\n\n- Prüfungen, Vorschauen, Üben und Export laufen auf deinem Mac und verbrauchen kein KI-Kontingent.\n- Diese Teile brauchen ein Update unserer Website, das noch nicht live ist: private Entwürfe zum Posten, Insights, Mitgliedschaft und das Abgleichen der Einstellungen. Bis dahin sind sie nicht verfügbar. Es wird nichts gepostet.\n- Solange ein Effekt aus Motion Studio im Film liegt, kannst du Clips nicht kürzen, teilen oder verschieben. Entferne den Effekt, ändere den Schnitt und füge ihn danach wieder ein.\n- Behältst du das ganze Bild, können schwarze Balken entstehen. Untertitel können im Querformat klein wirken, weil sie zum Bild gehören.\n- Die neuen Teile wurden mit computererzeugtem Material getestet. Prüfe jeden Film, bevor du ihn postest.\n- Das Posten aus der App ist noch nicht freigeschaltet.\n\n## Zurück zu 0.25.0\n\nSichere vor dem Update die App und ihre Daten. Beende Uppercut und stelle die frühere App zusammen mit ihren passenden Daten wieder her. Klicke für jedes Programm einmal auf Reparieren. Bewahre neue Exporte getrennt auf.\n\nBuild 24680960-e833-4a47-bdce-1f3ac88d4934 · 10b6dee2e147aa58137a344a9214927e9e613b25\n",
+    "notes_sha256": "585d8abc4d78a3f7273ed91318fbe210469f71ff9fd57b1ac340450b21b5bd8c"
+  }
+}
